@@ -1,0 +1,16 @@
+{
+  "produkt": {
+    "sku": "SLUCH-BT-PRO-2026",
+    "nazwa": "Słuchawki Bezprzewodowe ANC Pro",
+    "stan_magazynowy": 85,
+    "towar_w_drodze": 0,
+    "dni_do_dostawy": 0
+  },
+  "parametry_logistyczne": {
+    "srednia_dzienna_sprzedaz": 12,
+    "maksymalna_dzienna_sprzedaz": 20,
+    "sredni_czas_dostawy_dni": 3,
+    "maksymalny_czas_dostawy_dni": 5,
+    "stala_wielkosc_zamowienia": 100
+  }
+}
